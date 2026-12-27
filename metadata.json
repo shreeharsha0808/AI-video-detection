@@ -1,0 +1,8 @@
+{
+  "name": "DetectifyAI - Deepfake & AI Video Forensic Detector",
+  "description": "Automated forensic AI video detection, real-time authenticity prediction, interactive frame-by-frame visual graph, spectral heatmap visualization, and multi-platform URL verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
